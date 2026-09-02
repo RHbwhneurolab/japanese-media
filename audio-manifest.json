@@ -1,0 +1,3410 @@
+{
+ "version": 1,
+ "format": "mp3",
+ "language": "fr-FR",
+ "note": "Each clip: synthesize `text` in French, save as EXACTLY `file` (mp3). `rate` is a learner slow-down hint; `role` rotates voices for variety.",
+ "clips": [
+  {
+   "file": "frdex-0ed8a7c3f6c7869b.mp3",
+   "text": "明日の旅行を考えるとわくわくする。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-wakuwaku"
+  },
+  {
+   "file": "frdex-11a611a252f30505.mp3",
+   "text": "長年の友達とは以心伝心だ。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-ishin-denshin"
+  },
+  {
+   "file": "frdex-209f89f780ea4b4a.mp3",
+   "text": "貯金しなさいと言われると耳が痛い。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-mimi-ga-itai"
+  },
+  {
+   "file": "frdex-212e7b5870250a8c.mp3",
+   "text": "散歩は運動にも気分転換にもなり一石二鳥だ。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-isseki-nichou"
+  },
+  {
+   "file": "frdex-2327de903daa1790.mp3",
+   "text": "何度失敗しても七転び八起きだ。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-nanakorobi-yaoki"
+  },
+  {
+   "file": "frdex-2a079753e2a7d565.mp3",
+   "text": "毎日の貯金、塵も積もれば山となる。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-chirimo-tsumoreba"
+  },
+  {
+   "file": "frdex-3de61e2465e16f27.mp3",
+   "text": "夜空に星がきらきら輝いている。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-kirakira"
+  },
+  {
+   "file": "frdex-3ffa623732993cc4.mp3",
+   "text": "変わった趣味だが蓼食う虫も好き好きだ。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-tade-kuu-mushi"
+  },
+  {
+   "file": "frdex-4c21e677356731af.mp3",
+   "text": "海外を見て、井の中の蛙だったと気づいた。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-i-no-naka-no-kawazu"
+  },
+  {
+   "file": "frdex-4d6f67076412782a.mp3",
+   "text": "彼の説明は我田引水だ。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-gaden-insui"
+  },
+  {
+   "file": "frdex-579b834d4e852d48.mp3",
+   "text": "引っ越しを機に心機一転頑張る。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-shinki-itten"
+  },
+  {
+   "file": "frdex-59a68b808faae65c.mp3",
+   "text": "父はソファでぐうぐう寝ている。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-guuguu"
+  },
+  {
+   "file": "frdex-5ec4c2fcee2aacdb.mp3",
+   "text": "赤ちゃんがにこにこ笑っている。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-nikoniko"
+  },
+  {
+   "file": "frdex-66dddcc832e6c64d.mp3",
+   "text": "みんなの意見がばらばらでまとまらない。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-barabara"
+  },
+  {
+   "file": "frdex-7158e6fa6adabd74.mp3",
+   "text": "雨がざあざあ降っている。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-zaazaa"
+  },
+  {
+   "file": "frdex-740bb808400116a2.mp3",
+   "text": "来月の家賃のことで頭が痛い。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-atama-ga-itai"
+  },
+  {
+   "file": "frdex-7fe69a96a1e51db2.mp3",
+   "text": "お腹がぺこぺこで、何か食べたい。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-pekopeko"
+  },
+  {
+   "file": "frdex-8af650ca482f1006.mp3",
+   "text": "小さい子供は手がかかる。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-te-ga-kakaru"
+  },
+  {
+   "file": "frdex-8b6e63bdd692e48b.mp3",
+   "text": "急がば回れ、確実な方法を選ぼう。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-isogaba-maware"
+  },
+  {
+   "file": "frdex-9332d4a55ad55a6e.mp3",
+   "text": "難しい問題に四苦八苦した。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-shikuhakku"
+  },
+  {
+   "file": "frdex-a3ef8de8118f172f.mp3",
+   "text": "面接の前は胸がどきどきする。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-dokidoki"
+  },
+  {
+   "file": "frdex-a63f97e778247bef.mp3",
+   "text": "彼女は英語がぺらぺらだ。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-perapera"
+  },
+  {
+   "file": "frdex-ae7be745bec73a27.mp3",
+   "text": "怠けて落第したのは自業自得だ。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-jigou-jitoku"
+  },
+  {
+   "file": "frdex-b39e2aec8ce1ba27.mp3",
+   "text": "旅の出会いは一期一会、大切にしたい。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-ichigo-ichie"
+  },
+  {
+   "file": "frdex-bbce62de00e9f614.mp3",
+   "text": "食べ過ぎて胃がむかむかする。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-mukamuka"
+  },
+  {
+   "file": "frdex-bccad4009c6e27c4.mp3",
+   "text": "歴史を学ぶのは温故知新のためだ。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-onko-chishin"
+  },
+  {
+   "file": "frdex-be657a5c234a4459.mp3",
+   "text": "部長は業界で顔が広い。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-kao-ga-hiroi"
+  },
+  {
+   "file": "frdex-bed62e146edaa2c7.mp3",
+   "text": "プロでも失敗する。猿も木から落ちるさ。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-saru-mo-ki-kara"
+  },
+  {
+   "file": "frdex-ca12dde75f7079a0.mp3",
+   "text": "彼に高級ワインは猫に小判だ。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-neko-ni-koban"
+  },
+  {
+   "file": "frdex-ca7ad33c301f37e8.mp3",
+   "text": "息子が合格して鼻が高い。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-hana-ga-takai"
+  },
+  {
+   "file": "frdex-cca2e93c634af9a2.mp3",
+   "text": "あの人は口が軽いから気をつけて。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-kuchi-ga-karui"
+  },
+  {
+   "file": "frdex-d13e47135324ea38.mp3",
+   "text": "花見より食べ物、まさに花より団子だ。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-hana-yori-dango"
+  },
+  {
+   "file": "frdex-d35d4b597ca05e64.mp3",
+   "text": "彼女は甘いものに目がない。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-me-ga-nai"
+  },
+  {
+   "file": "frdex-d7070f61055fa6b4.mp3",
+   "text": "石の上にも三年、今の仕事を続けよう。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-ishi-no-ue-nimo"
+  },
+  {
+   "file": "frdex-d94f624beaf06c69.mp3",
+   "text": "予定が変わっても臨機応変に対応する。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "idiom-ex:idm-rinki-ouhen"
+  },
+  {
+   "file": "frdex-e5e50c37532c8ded.mp3",
+   "text": "年末は猫の手も借りたいほど忙しい。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "idiom-ex:idm-neko-no-te"
+  },
+  {
+   "file": "frdex-ee750d7f3844c8b7.mp3",
+   "text": "彼の態度には本当に腹が立つ。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-hara-ga-tatsu"
+  },
+  {
+   "file": "frdex-f011dbfbb9d1c2ab.mp3",
+   "text": "好みは十人十色だから、正解はない。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-juunin-toiro"
+  },
+  {
+   "file": "frdex-f67dabe6de476482.mp3",
+   "text": "彼は悪い仕事から足を洗った。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "idiom-ex:idm-ashi-wo-arau"
+  },
+  {
+   "file": "frfa-08a070c801ee6aef.mp3",
+   "text": "ジュース",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "fauxami:fa-juice"
+  },
+  {
+   "file": "frfa-127958b07f90297b.mp3",
+   "text": "バイキング",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "fauxami:fa-viking"
+  },
+  {
+   "file": "frfa-235390f122571e55.mp3",
+   "text": "マンション",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "fauxami:fa-mansion"
+  },
+  {
+   "file": "frfa-23eedbcde0a3884d.mp3",
+   "text": "クレーム",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "fauxami:fa-claim"
+  },
+  {
+   "file": "frfa-2dd5ca6b6bfa8d89.mp3",
+   "text": "サービス",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "fauxami:fa-service"
+  },
+  {
+   "file": "frfa-31a32890887ed96b.mp3",
+   "text": "ソフト",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "fauxami:fa-soft"
+  },
+  {
+   "file": "frfa-3456f447797ce4b0.mp3",
+   "text": "カンニング",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "fauxami:fa-cunning"
+  },
+  {
+   "file": "frfa-39d8f9c74dbfa179.mp3",
+   "text": "ナイーブ",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "fauxami:fa-naive"
+  },
+  {
+   "file": "frfa-61a23846a5720ef2.mp3",
+   "text": "マイペース",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "fauxami:fa-my-pace"
+  },
+  {
+   "file": "frfa-740c64c4e93af7a0.mp3",
+   "text": "ハイテンション",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "fauxami:fa-high-tension"
+  },
+  {
+   "file": "frfa-7cf3b5446d47828e.mp3",
+   "text": "コンセント",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "fauxami:fa-consent"
+  },
+  {
+   "file": "frfa-7fc267f6fbeae5ae.mp3",
+   "text": "パン",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "fauxami:fa-pan"
+  },
+  {
+   "file": "frfa-86b8f41e78a5e12f.mp3",
+   "text": "スマート",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "fauxami:fa-smart"
+  },
+  {
+   "file": "frfa-b6dcfdb80b6a94e5.mp3",
+   "text": "タレント",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "fauxami:fa-talent"
+  },
+  {
+   "file": "frfa-c55126c0d67b3b2a.mp3",
+   "text": "フリー",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "fauxami:fa-free"
+  },
+  {
+   "file": "frfa-f6979c0935be2117.mp3",
+   "text": "テンション",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "fauxami:fa-tension"
+  },
+  {
+   "file": "frft-02f2bb5b9878b1f5.mp3",
+   "text": "「シーサー」という守り神の像が屋根にあります。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-0df22ca45f4a8400.mp3",
+   "text": "祇園は芸者で有名な町です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-1080d8eb2c13ee5e.mp3",
+   "text": "金沢は加賀藩の前田家の城下町でした。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-195f64bb13b595e9.mp3",
+   "text": "大阪の言葉は「大阪弁」と言います。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-1ac59a7db2a97a7b.mp3",
+   "text": "原爆ドームは世界遺産になっています。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-1adb93ff663355d1.mp3",
+   "text": "抹茶や和菓子が有名です。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-1ca7776961a4d695.mp3",
+   "text": "芦ノ湖から富士山がよく見えます。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-203d8fd3732aeabd.mp3",
+   "text": "沖縄は昔、琉球王国でした。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-214e751e40c821ff.mp3",
+   "text": "札幌は北海道で一番大きい都市です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-2267e7a1a3c23711.mp3",
+   "text": "一年中あたたかく、冬も雪は降りません。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-241034f36e4e38d7.mp3",
+   "text": "北海道は日本の面積の約5分の1です。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-29861e84b5e9512d.mp3",
+   "text": "東京の人口は約1400万人です。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-346b81d7f590602c.mp3",
+   "text": "三線という楽器が有名です。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-348d754641c6af0d.mp3",
+   "text": "築地と豊洲には大きな魚の市場があります。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-37563fb7164bf2eb.mp3",
+   "text": "京都には世界遺産が17もあります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-38c22e99905f2fc4.mp3",
+   "text": "宮島の厳島神社も世界遺産です。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-39d0d8be76f5fa7f.mp3",
+   "text": "富士山のまわりには「富士五湖」があります。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-3aeff7232ba7dc44.mp3",
+   "text": "奈良には8つの世界遺産があります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-3bdb4393de16fa68.mp3",
+   "text": "ラベンダー畑で有名な富良野があります。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-3f5c39a93b321032.mp3",
+   "text": "近江町市場は新鮮な海の幸で有名です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-4d4406917910d0d5.mp3",
+   "text": "海の幸やジンギスカンが名物です。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-4eabd59782800e35.mp3",
+   "text": "箱根は温泉と美術館で有名です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-4f7c6e18738a9c36.mp3",
+   "text": "広島はカキの産地としても有名です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-5707f4ff0ffe5082.mp3",
+   "text": "金閣寺は金でおおわれています。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-5b2ef977f590e2a8.mp3",
+   "text": "ひがし茶屋街には古い茶屋が並んでいます。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-5c3cd25f8981732b.mp3",
+   "text": "山手線は東京の中心をぐるっと回ります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-5d0a54082231eaa3.mp3",
+   "text": "富士山は2013年に世界遺産になりました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-63270394bfb354be.mp3",
+   "text": "冬には雪が多く降ります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-63e8f8d1b2a6d853.mp3",
+   "text": "1868年に都が京都から東京に移りました。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-6479915ae2072934.mp3",
+   "text": "2025年に大阪で万博が開かれました。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-6b5713fea83dc454.mp3",
+   "text": "北海道はもともとアイヌの人々の土地でした。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-6d1cc9f1fc1272d3.mp3",
+   "text": "富士山は多くの絵や俳句にえがかれてきました。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-6dc928c2268b69f8.mp3",
+   "text": "東京スカイツリーは高さ634メートルです。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-727550298e74160d.mp3",
+   "text": "「奈良時代」という時代の名前になっています。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-84c5e6bc3c7d50ed.mp3",
+   "text": "兼六園は日本三名園の一つです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-8561b7090dd88d1e.mp3",
+   "text": "伏見稲荷には赤い鳥居がたくさんあります。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-85b826eefcb80f5e.mp3",
+   "text": "道頓堀のグリコの看板は有名です。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-874bf4b6a1b87633.mp3",
+   "text": "沖縄は1972年に日本に返されました。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-8dd552d72b5c4c95.mp3",
+   "text": "美しいサンゴ礁でダイビングができます。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-92ed14c67488c89f.mp3",
+   "text": "満潮のとき、鳥居が海にうかんで見えます。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-93c927fadc67b63d.mp3",
+   "text": "たこ焼きとお好み焼きは大阪の名物です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-98343917e80fdb95.mp3",
+   "text": "奈良公園には約千頭のシカがいます。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-9be3fcec5fcfd5fe.mp3",
+   "text": "お笑いの文化がさかんです。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-9dec68a46457ae63.mp3",
+   "text": "大阪城は豊臣秀吉が建てました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-a0f5e31dc98d4fa0.mp3",
+   "text": "大阪は昔、商人の町でした。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-a14a56b6d2513f14.mp3",
+   "text": "ユニバーサル・スタジオ・ジャパンがあります。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:osaka:fact"
+  },
+  {
+   "file": "frft-a14b03b3293e9bf7.mp3",
+   "text": "北海道の牛乳やチーズは有名です。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-aa8a7a534a1d4dac.mp3",
+   "text": "京都は794年から1868年まで都でした。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-af0e4553af4eb69e.mp3",
+   "text": "登山できるのは主に夏の間だけです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-b444127720842846.mp3",
+   "text": "奈良は710年に日本の都になりました。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-b786054e3deeaa77.mp3",
+   "text": "春には上野公園で桜を見ます。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-b8c4004b57698d5b.mp3",
+   "text": "ゴーヤーチャンプルーは沖縄の名物料理です。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-b9e37343a005201c.mp3",
+   "text": "「金沢」は「金の沢」という意味です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-ba4eae09b6206af4.mp3",
+   "text": "知床は自然が守られた世界遺産です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-bb6750576ed323f7.mp3",
+   "text": "京都は戦争の空襲をほとんど受けませんでした。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-bc57a718ab606f45.mp3",
+   "text": "富士山の高さは3776メートルです。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-c37028dc786dc237.mp3",
+   "text": "シカは神の使いだと考えられてきました。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-c4a44bea9ffeb9ca.mp3",
+   "text": "平和記念公園では毎年平和を祈ります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-c5f4fb6792127aa8.mp3",
+   "text": "1945年8月6日に原爆が落とされました。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-cedb25845726f50c.mp3",
+   "text": "沖縄の人は長生きで有名です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:okinawa:fact"
+  },
+  {
+   "file": "frft-d534963f5928ac50.mp3",
+   "text": "日本の金箔の約99％は金沢で作られます。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-d55ac16d78c17688.mp3",
+   "text": "2015年に北陸新幹線が金沢まで通りました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kanazawa:fact"
+  },
+  {
+   "file": "frft-d83851235dcb7795.mp3",
+   "text": "シカせんべいという、シカのためのおやつが売られています。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-d857b1ffd573bc96.mp3",
+   "text": "毎年2月に「さっぽろ雪まつり」が開かれます。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hokkaido:fact"
+  },
+  {
+   "file": "frft-d8e373a473aab14a.mp3",
+   "text": "宮島にもシカが自由に歩いています。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-da4c7ca6fd5ab22e.mp3",
+   "text": "渋谷のスクランブル交差点は世界で有名です。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-dbbda374b3ea16fb.mp3",
+   "text": "広島風のお好み焼きが名物です。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hiroshima:fact"
+  },
+  {
+   "file": "frft-ddeda7d843ae0aaf.mp3",
+   "text": "秋には紅葉がとてもきれいです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kyoto:fact"
+  },
+  {
+   "file": "frft-e63cbd18eed542cb.mp3",
+   "text": "東大寺の大仏は高さ約15メートルです。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "frft-e807faed4362c3b6.mp3",
+   "text": "富士山は火山で、最後の噴火は1707年でした。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:fuji-hakone:fact"
+  },
+  {
+   "file": "frft-f7c34ce892444318.mp3",
+   "text": "東京は昔「江戸」と呼ばれていました。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:tokyo:fact"
+  },
+  {
+   "file": "frft-fbf188a4d7931186.mp3",
+   "text": "法隆寺は世界で最も古い木の建物です。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:nara:fact"
+  },
+  {
+   "file": "fridm-0da49d4073f5bf14.mp3",
+   "text": "口が軽い",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-kuchi-ga-karui"
+  },
+  {
+   "file": "fridm-10454572d74e90fe.mp3",
+   "text": "足を洗う",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-ashi-wo-arau"
+  },
+  {
+   "file": "fridm-15864de2b6899c90.mp3",
+   "text": "以心伝心",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-ishin-denshin"
+  },
+  {
+   "file": "fridm-1809cc23b5b8ace9.mp3",
+   "text": "耳が痛い",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-mimi-ga-itai"
+  },
+  {
+   "file": "fridm-1f0ae67403c2519f.mp3",
+   "text": "にこにこ",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-nikoniko"
+  },
+  {
+   "file": "fridm-30dc13fb20e1f217.mp3",
+   "text": "頭が痛い",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-atama-ga-itai"
+  },
+  {
+   "file": "fridm-33f39ad96bb8b5ec.mp3",
+   "text": "ばらばら",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-barabara"
+  },
+  {
+   "file": "fridm-3ba1ec0be568e172.mp3",
+   "text": "ぐうぐう",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-guuguu"
+  },
+  {
+   "file": "fridm-3ea42ad415f83fea.mp3",
+   "text": "四苦八苦",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-shikuhakku"
+  },
+  {
+   "file": "fridm-4774a5ed509f6a3d.mp3",
+   "text": "ざあざあ",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-zaazaa"
+  },
+  {
+   "file": "fridm-4d480fa7ef5142d0.mp3",
+   "text": "臨機応変",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-rinki-ouhen"
+  },
+  {
+   "file": "fridm-5ad0cefd2fe1e055.mp3",
+   "text": "一石二鳥",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-isseki-nichou"
+  },
+  {
+   "file": "fridm-6a0e6f6b78eda155.mp3",
+   "text": "塵も積もれば山となる",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-chirimo-tsumoreba"
+  },
+  {
+   "file": "fridm-6a85beb3bfa41c4a.mp3",
+   "text": "井の中の蛙大海を知らず",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-i-no-naka-no-kawazu"
+  },
+  {
+   "file": "fridm-6ca0a7011ec7bca4.mp3",
+   "text": "急がば回れ",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-isogaba-maware"
+  },
+  {
+   "file": "fridm-70789e8665a3c58d.mp3",
+   "text": "きらきら",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-kirakira"
+  },
+  {
+   "file": "fridm-7745d0888e69cc38.mp3",
+   "text": "手がかかる",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-te-ga-kakaru"
+  },
+  {
+   "file": "fridm-8902673d300915d7.mp3",
+   "text": "ぺらぺら",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-perapera"
+  },
+  {
+   "file": "fridm-8d2de6d0de645dbb.mp3",
+   "text": "我田引水",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-gaden-insui"
+  },
+  {
+   "file": "fridm-94a54f4960ccede6.mp3",
+   "text": "石の上にも三年",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-ishi-no-ue-nimo"
+  },
+  {
+   "file": "fridm-9579dd0fb80fb7dd.mp3",
+   "text": "わくわく",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-wakuwaku"
+  },
+  {
+   "file": "fridm-991517c02a584172.mp3",
+   "text": "一期一会",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-ichigo-ichie"
+  },
+  {
+   "file": "fridm-9a8b1cd6d9697ce0.mp3",
+   "text": "花より団子",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-hana-yori-dango"
+  },
+  {
+   "file": "fridm-9af588185a5aa1d2.mp3",
+   "text": "むかむか",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-mukamuka"
+  },
+  {
+   "file": "fridm-aa8976142629d557.mp3",
+   "text": "腹が立つ",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-hara-ga-tatsu"
+  },
+  {
+   "file": "fridm-b5302e6393b9bdcb.mp3",
+   "text": "鼻が高い",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-hana-ga-takai"
+  },
+  {
+   "file": "fridm-bea87b90373cfccd.mp3",
+   "text": "目がない",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-me-ga-nai"
+  },
+  {
+   "file": "fridm-ceeed1a081ba9352.mp3",
+   "text": "顔が広い",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-kao-ga-hiroi"
+  },
+  {
+   "file": "fridm-d92d597981419510.mp3",
+   "text": "蓼食う虫も好き好き",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-tade-kuu-mushi"
+  },
+  {
+   "file": "fridm-e1130f4b0f124c18.mp3",
+   "text": "十人十色",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-juunin-toiro"
+  },
+  {
+   "file": "fridm-f074af6883f81457.mp3",
+   "text": "自業自得",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-jigou-jitoku"
+  },
+  {
+   "file": "fridm-f0b48f0bb57a3c5c.mp3",
+   "text": "猫に小判",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "idiom:idm-neko-ni-koban"
+  },
+  {
+   "file": "fridm-f28d7214188aabc4.mp3",
+   "text": "猿も木から落ちる",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-saru-mo-ki-kara"
+  },
+  {
+   "file": "fridm-f3166dad19edde54.mp3",
+   "text": "猫の手も借りたい",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-neko-no-te"
+  },
+  {
+   "file": "fridm-f4961ccf1907a5b3.mp3",
+   "text": "温故知新",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "idiom:idm-onko-chishin"
+  },
+  {
+   "file": "fridm-f730bd0574fe0600.mp3",
+   "text": "どきどき",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-dokidoki"
+  },
+  {
+   "file": "fridm-fa40e9726dd8a931.mp3",
+   "text": "七転び八起き",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-nanakorobi-yaoki"
+  },
+  {
+   "file": "fridm-fab4223e9bb70300.mp3",
+   "text": "心機一転",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-shinki-itten"
+  },
+  {
+   "file": "fridm-ffd06c79863e9d30.mp3",
+   "text": "ぺこぺこ",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "idiom:idm-pekopeko"
+  },
+  {
+   "file": "frov-087e6d907f49cc88.mp3",
+   "text": "富士山は日本で一番高い山です。とても美しくて、昔から大切にされてきました。近くの箱根は温泉で有名で、富士山もよく見えます。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:fuji-hakone:overview"
+  },
+  {
+   "file": "frov-1e95497d6d8a4faf.mp3",
+   "text": "広島は1945年に原子ばくだんが落とされた町です。今は平和を大切にする、明るい都市になりました。近くの宮島には海に立つ鳥居があります。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hiroshima:overview"
+  },
+  {
+   "file": "frov-5d2516b8d029e8f6.mp3",
+   "text": "東京は日本の首都で、世界でいちばん大きな都市の一つです。古いお寺と新しいビルが一緒にあります。電車がとても便利で、どこへでも行けます。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:tokyo:overview"
+  },
+  {
+   "file": "frov-679a8c01b6362481.mp3",
+   "text": "金沢は日本海に近い、古い城下町です。戦争でこわれなかったので、昔の町なみが残っています。美しい庭園や金箔で有名です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kanazawa:overview"
+  },
+  {
+   "file": "frov-6c6a39257714d50a.mp3",
+   "text": "京都は約千年の間、日本の都でした。たくさんのお寺や神社があります。古い町なみが残っていて、着物を着た人も見られます。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kyoto:overview"
+  },
+  {
+   "file": "frov-732e4b4d224df42a.mp3",
+   "text": "大阪は日本で三番目に大きい都市です。おいしい食べ物で有名で、「食い倒れ」の町と呼ばれています。人が明るくて、おもしろいと言われています。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:osaka:overview"
+  },
+  {
+   "file": "frov-768837ce2b9ab255.mp3",
+   "text": "奈良は京都より前の、日本の古い都です。大きな大仏と、公園を自由に歩くシカで有名です。とても古いお寺がたくさんあります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:nara:overview"
+  },
+  {
+   "file": "frov-d3189c72e343559a.mp3",
+   "text": "沖縄は日本の一番南にある、あたたかい島々です。海がとても青くて、きれいです。昔は琉球王国という国で、独自の文化があります。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:okinawa:overview"
+  },
+  {
+   "file": "frov-dbb821f3b16f8409.mp3",
+   "text": "北海道は日本で一番北にある大きな島です。冬はとても寒くて、雪がたくさん降ります。自然が豊かで、おいしい食べ物も多いです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hokkaido:overview"
+  },
+  {
+   "file": "frpb-00b3b7029ab59554.mp3",
+   "text": "五分くらいです。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-01a91ed3d0eab9b2.mp3",
+   "text": "こんにちは。チェックインをお願いします。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-01f3f95167151547.mp3",
+   "text": "チェックアウトは何時ですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-01faeb348123a63f.mp3",
+   "text": "ICカードで払います。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-02bf95203cad1058.mp3",
+   "text": "水をもらえますか。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-05697358489e881f.mp3",
+   "text": "こんにちは。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-05931d31d46dcc72.mp3",
+   "text": "終電は何時ですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-05fa3e0f65aad850.mp3",
+   "text": "財布をなくしました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-08e66c89a111e105.mp3",
+   "text": "右に曲がってください。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-0b1558a5152fd63b.mp3",
+   "text": "袋はご利用ですか。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-0ba12b398dfa801f.mp3",
+   "text": "これはいくらですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-0d1ab880645df61b.mp3",
+   "text": "かしこまりました。お箸はご入用ですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-0dfd6a27bf982af3.mp3",
+   "text": "この道をまっすぐ行ってください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-0e935731c83f405d.mp3",
+   "text": "この薬はいつ飲みますか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-121caadabdafc6fb.mp3",
+   "text": "地図で教えてもらえますか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-141524f4ed90eaea.mp3",
+   "text": "出身はどちらですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-1a646c252b6d8407.mp3",
+   "text": "別々にお願いします。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-1fc336be82cfe0d8.mp3",
+   "text": "こちらへどうぞ。ご注文はお決まりですか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-20ce8dcf33999d96.mp3",
+   "text": "注文をお願いします。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-216a868104276ca5.mp3",
+   "text": "はい、ございます。試着なさいますか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-228ac5f8a6dc1576.mp3",
+   "text": "風邪薬はありますか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-22ed1ab4ac7dddf4.mp3",
+   "text": "はい。ラーメンを二つお願いします。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-22ff20ada5151f3c.mp3",
+   "text": "ありがとうございます。これからよろしくお願いします。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-24d5299dd812ebd1.mp3",
+   "text": "歩いて何分ですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-25dff07919d22509.mp3",
+   "text": "はい、お願いします。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-2743523b66407960.mp3",
+   "text": "駅はどこですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-29162a7b71700366.mp3",
+   "text": "ありがとうございます。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-29c8fa41c8c33920.mp3",
+   "text": "これをください。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-2b157d888b0e36e1.mp3",
+   "text": "こちらこそ、よろしくお願いします。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-2b2b699a633aadc5.mp3",
+   "text": "出口はどちらですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-2b3551b760f41e18.mp3",
+   "text": "お元気ですか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-2f3ebacc99be434a.mp3",
+   "text": "荷物を預かってもらえますか。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-2f473bb0198e8681.mp3",
+   "text": "分かりました。ありがとうございます。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-3088dc20bfc81133.mp3",
+   "text": "京都まで一枚ください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-32c04503b71a1c25.mp3",
+   "text": "免税できますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-3b22c4bf964507f4.mp3",
+   "text": "試着してもいいですか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-3c22e8a607d71a24.mp3",
+   "text": "袋をください。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-3c39203c48ca0f41.mp3",
+   "text": "はじめまして。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-3d091d03ed5bd4c4.mp3",
+   "text": "これはどこにありますか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-3d406043180d2fda.mp3",
+   "text": "切符はどこで買えますか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-3e5bbef81122d26e.mp3",
+   "text": "喉は痛いですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-436fc1cb4b7080f5.mp3",
+   "text": "はじめまして。スミスです。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-44bafe465600175e.mp3",
+   "text": "部屋を変えてもらえますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-49e3b8340b484303.mp3",
+   "text": "すぐそこです。一緒に行きます。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-emergency"
+  },
+  {
+   "file": "frpb-4f045262bebef7c1.mp3",
+   "text": "いらっしゃいませ。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-528d6292ae623f87.mp3",
+   "text": "十時半です。お急ぎください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-train"
+  },
+  {
+   "file": "frpb-54305c3835f29a2e.mp3",
+   "text": "肉は食べられません。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-5431f4f9e4a371e7.mp3",
+   "text": "ありがとうございます。本当に助かります。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-emergency"
+  },
+  {
+   "file": "frpb-5590264f0fa3c5b8.mp3",
+   "text": "お腹が痛いです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-561401d902bf4a1c.mp3",
+   "text": "予約しています。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-56f83834061b6620.mp3",
+   "text": "それは大変ですね。交番に行きましょう。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-emergency"
+  },
+  {
+   "file": "frpb-589f6915a756d9d8.mp3",
+   "text": "この電車は急行ですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-5a15505699bb1e95.mp3",
+   "text": "アメリカから来ました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-5a54c3035246c614.mp3",
+   "text": "ICカードにチャージしたいです。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-5ab1d5a9eccd571f.mp3",
+   "text": "はい、どうぞ。朝食は何時からですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-5b6683824fe76aac.mp3",
+   "text": "プレゼント用に包んでください。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-5d6cab2af60636af.mp3",
+   "text": "気分が悪いです。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-600df00e71902373.mp3",
+   "text": "この電車は新宿に行きますか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-634827a7bddc671f.mp3",
+   "text": "このお弁当を温めてください。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-661538c78d54622a.mp3",
+   "text": "田中と申します。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-69debae5db99ed64.mp3",
+   "text": "歩いてどのくらいですか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-6a0720e4e96c8414.mp3",
+   "text": "ちょっと見ているだけです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-6bdf0c638314fa23.mp3",
+   "text": "お飲み物はいかがですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-6ca2e94f3252b5ce.mp3",
+   "text": "ありがとうございます。助かりました。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-6da1ff4c95d0b7f5.mp3",
+   "text": "はい、少し痛いです。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-6db477998be04a5a.mp3",
+   "text": "また会いましょう。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-6ef2e9feddf25e38.mp3",
+   "text": "助けて！",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-6f98511b9b7518d2.mp3",
+   "text": "保険証を持っていません。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-702231b34b78fbbc.mp3",
+   "text": "細かいお金がありません。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-720b38898c232e58.mp3",
+   "text": "すみません、東京駅はどこですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-724013068d57f138.mp3",
+   "text": "Mサイズはありますか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-73b5dd3366250193.mp3",
+   "text": "ここから近いですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-76069ab77e6e51c1.mp3",
+   "text": "道に迷いました。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-79e5fa92564bc862.mp3",
+   "text": "いいえ、大丈夫です。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-7ab2688f919b08c4.mp3",
+   "text": "熱があります。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-80249f87b1ca27b6.mp3",
+   "text": "カードで払えますか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-820790a7e693d5e3.mp3",
+   "text": "エアコンが効きません。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-82d0dfb9bacc20f9.mp3",
+   "text": "温めてください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-8355976b686ee3c7.mp3",
+   "text": "風邪ですね。薬を出します。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-8a359dbb092ab0f4.mp3",
+   "text": "試着室はあちらです。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-8b0261c7d9243c69.mp3",
+   "text": "かしこまりました。少々お待ちください。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-8b9236cd4b8657ba.mp3",
+   "text": "はい。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-8c1be7399fb8d465.mp3",
+   "text": "警察を呼んでください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-8d585fa806a91c68.mp3",
+   "text": "承りました。パスポートを拝見します。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-8e73ded9842cc818.mp3",
+   "text": "コピーを取りたいです。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-902cd87a62e6bf4c.mp3",
+   "text": "英語が話せる先生はいますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-921b65b9b76a3342.mp3",
+   "text": "レシートをください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-94ce18aeb88d0a23.mp3",
+   "text": "タオルをもう一枚ください。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-955a04c7753f272d.mp3",
+   "text": "咳が出ます。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-97316181c6739acc.mp3",
+   "text": "別の色はありますか。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-9a9c7676915c304f.mp3",
+   "text": "そうですか。日本語がお上手ですね。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-9e663f2d4f0583b9.mp3",
+   "text": "まっすぐ行ってください。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-9e9f3b48f7f9f64a.mp3",
+   "text": "お箸をください。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-9ed524ed1b8b5d4c.mp3",
+   "text": "パスポートを盗まれました。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-9f299b19386d1db5.mp3",
+   "text": "ここでお金をおろせますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-a4514e4b34aa930c.mp3",
+   "text": "お会計をお願いします。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-a4a42f4dfb6e621d.mp3",
+   "text": "どうしましたか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-a6d67cc9b81183d6.mp3",
+   "text": "次の電車は何時ですか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-a87aff63b4202793.mp3",
+   "text": "スミスです。予約しています。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-a8c5216708b0ca33.mp3",
+   "text": "お茶をお願いします。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-aa70a746f8b4c7c3.mp3",
+   "text": "朝七時からです。お部屋は五階です。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-ad92fef22ff81319.mp3",
+   "text": "これをください。カードで払えますか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-ada0b31e14259aae.mp3",
+   "text": "すみません、助けてください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-emergency"
+  },
+  {
+   "file": "frpb-ae81b5bd6ce34505.mp3",
+   "text": "Wi-Fiのパスワードを教えてください。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-b61f65af5da37f8c.mp3",
+   "text": "何番線ですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-bad440288280fadd.mp3",
+   "text": "とてもおいしいです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-bbe79916765ca460.mp3",
+   "text": "ここはどこですか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-bd7c5798ceded71e.mp3",
+   "text": "はじめまして。田中と申します。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-bdecbf94dc5dacfb.mp3",
+   "text": "交番はどこですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-emergency"
+  },
+  {
+   "file": "frpb-be01c1fc1bb19b7c.mp3",
+   "text": "二人です。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-bebfa3625f60b14a.mp3",
+   "text": "大丈夫ですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-bff543ec14ba4c91.mp3",
+   "text": "新幹線が便利ですよ。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-train"
+  },
+  {
+   "file": "frpb-c18af0a8d317da93.mp3",
+   "text": "昨日から熱があります。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-c537d9df33c263e5.mp3",
+   "text": "袋はいりません。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-c6566ed824939bcc.mp3",
+   "text": "助けてください。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-c88a3ab6857ecbdb.mp3",
+   "text": "二つ目の信号を右に曲がります。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-directions"
+  },
+  {
+   "file": "frpb-c89def70b6dc8ba7.mp3",
+   "text": "税込みで二千円です。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-cab1963e4dce9c73.mp3",
+   "text": "チェックインをお願いします。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-ce7f41e358369ec5.mp3",
+   "text": "スミスさんは出身はどちらですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-introductions"
+  },
+  {
+   "file": "frpb-cfcffe022533fa15.mp3",
+   "text": "すみません、道を教えてください。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-d027258331ac68ba.mp3",
+   "text": "頭が痛いです。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-d4764d13ab5a1694.mp3",
+   "text": "薬にアレルギーがあります。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-doctor"
+  },
+  {
+   "file": "frpb-d71a864969a11bb0.mp3",
+   "text": "すみません、大阪に行きたいです。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase-d:jp-train"
+  },
+  {
+   "file": "frpb-d9ebfd5311c820df.mp3",
+   "text": "現金で払います。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-daa7d35e8336bde8.mp3",
+   "text": "タクシーを呼んでもらえますか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-dbbea5e562d1064a.mp3",
+   "text": "もっと大きいサイズはありますか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-dc7d8d87c2c2c375.mp3",
+   "text": "十四番線です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-train"
+  },
+  {
+   "file": "frpb-dd892bcc30eb867f.mp3",
+   "text": "救急車を呼んでください。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-de6278432fd1315c.mp3",
+   "text": "左に曲がってください。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-directions"
+  },
+  {
+   "file": "frpb-de9ded60957648d5.mp3",
+   "text": "お名前は何ですか。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-dfc6ae7dfd3bf809.mp3",
+   "text": "朝食は何時からですか。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-hotel"
+  },
+  {
+   "file": "frpb-e0db4dbed72ca34d.mp3",
+   "text": "おはようございます。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-edebdb3c3d9bdc7c.mp3",
+   "text": "英語が話せる人はいますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-emergency"
+  },
+  {
+   "file": "frpb-ee8d1663005b63ff.mp3",
+   "text": "いつ飲めばいいですか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-eeba863748fcc9fd.mp3",
+   "text": "いらっしゃいませ。何名様ですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase-d:jp-restaurant"
+  },
+  {
+   "file": "frpb-f1c773ace482b88b.mp3",
+   "text": "どこで乗り換えますか。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "phrase:jp-train"
+  },
+  {
+   "file": "frpb-f49ff51695b8f531.mp3",
+   "text": "すみません、メニューをお願いします。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-f527b407fc4c6c45.mp3",
+   "text": "少し安くなりますか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-shopping"
+  },
+  {
+   "file": "frpb-f6a6e1e540092ce4.mp3",
+   "text": "これは辛いですか。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-f83e314d4bdd94d5.mp3",
+   "text": "はい、大丈夫です。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpb-f8795a3652af0c6d.mp3",
+   "text": "お名前をお願いします。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-hotel"
+  },
+  {
+   "file": "frpb-f895150cbd84a8ee.mp3",
+   "text": "六百五十円です。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "phrase-d:jp-konbini"
+  },
+  {
+   "file": "frpb-f8fb4b8bac4d0108.mp3",
+   "text": "ICカードで払えますか。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-konbini"
+  },
+  {
+   "file": "frpb-f9e1d6545c6d3345.mp3",
+   "text": "おすすめは何ですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase:jp-restaurant"
+  },
+  {
+   "file": "frpb-fafacc19ecaa75d4.mp3",
+   "text": "食後に一日三回飲んでください。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-doctor"
+  },
+  {
+   "file": "frpb-febf6fd67467635d.mp3",
+   "text": "どうぞよろしくお願いします。",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "phrase:jp-introductions"
+  },
+  {
+   "file": "frpb-ff525f1117ed0ce0.mp3",
+   "text": "すみません、このTシャツはいくらですか。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "phrase-d:jp-shopping"
+  },
+  {
+   "file": "frpl-0041ff6a821fe5c7.mp3",
+   "text": "神社やシカで知られる、美しい小さな島です。 広島湾",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-0a3106e7e1c69b42.mp3",
+   "text": "川ぞいにある静かで古い茶屋街です。 金沢市の中心",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-0cf6ce25470d546a.mp3",
+   "text": "落ち着いた庭と砂の山が美しいお寺です。 京都市左京区",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-0d1cec252fa5f1c6.mp3",
+   "text": "外にたくさんの彫刻が置かれた、めずらしい美術館です。 神奈川県箱根町",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-0f0a9cca0392d88d.mp3",
+   "text": "沖縄戦の犠牲者をおぼえ、平和を祈る公園です。 糸満市",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-0ff014938205facb.mp3",
+   "text": "新しい魚の市場で、マグロのせりが見られます。 江東区",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-15e5026f9553d1da.mp3",
+   "text": "芦ノ湖のほとりにあり、水に立つ赤い鳥居が有名です。 神奈川県箱根町",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-1a5a06c11bdbdd03.mp3",
+   "text": "大きなジンベエザメが見られる、世界でも有名な水族館です。 本部町",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-1e75b752997a4849.mp3",
+   "text": "新世界にある古い展望塔で、下町の名所です。 大阪市浪速区",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-20b61bbef8195c9f.mp3",
+   "text": "前田家の城で、兼六園のとなりにあります。 金沢市の中心",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-2609556e8e213b64.mp3",
+   "text": "火山の近くにある美しい湖で、温泉もあります。 北海道の南西部",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-2707aaa740e22312.mp3",
+   "text": "二つのビルが上でつながった建物で、屋上の展望台が有名です。 大阪市北区",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-2764d93c88b026c6.mp3",
+   "text": "五重塔で有名な、藤原氏ゆかりのお寺です。 奈良市の奈良公園の近く",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-2dbe73922e00ffb8.mp3",
+   "text": "金でおおわれた美しいお寺で、池に姿が映ります。 京都市北区",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-330ef64f369288c0.mp3",
+   "text": "古い運河とガラス細工で知られる港町です。 札幌の近く",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-335c17a005cee8d4.mp3",
+   "text": "赤い鳥居が山の上まで続く有名な神社です。 京都市伏見区",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-3455c8b0a8bd1d58.mp3",
+   "text": "美しい二つの塔で知られる古いお寺です。 奈良市西部",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-3519972603bbb266.mp3",
+   "text": "海の上に建てられた神社で、赤い鳥居が有名です。 宮島",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-38968d73c2e21814.mp3",
+   "text": "天皇が住む場所で、まわりには広い庭園があります。 千代田区",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-39b99288081c9684.mp3",
+   "text": "手つかずの自然が残る半島で、世界遺産です。 北海道の東のはし",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-400860c770bc3471.mp3",
+   "text": "日本で一番高い山で、雪をかぶった姿が美しいです。 静岡県と山梨県の間",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-4fb8d57f942d580c.mp3",
+   "text": "昔の武士の家が残る、土の塀が続く町です。 金沢市の中心",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-517e562d62dfdf71.mp3",
+   "text": "富士五湖の一つで、水にうつる「逆さ富士」が有名です。 山梨県富士河口湖町",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-52dbb41fb9763a68.mp3",
+   "text": "火山の湯気が上がる谷で、黒いたまごが名物です。 神奈川県箱根町",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-54708991b89a87e3.mp3",
+   "text": "東京で一番古いお寺です。大きな赤い門が有名です。 台東区の浅草",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-5558799a44670a13.mp3",
+   "text": "昔の都の宮殿があった広い場所です。 奈良市",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-560de337466c7d3a.mp3",
+   "text": "豊臣秀吉が建てた大きな城で、公園の中にあります。 大阪市中央区",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-58e9143ece458a97.mp3",
+   "text": "琉球王国の王の城で、赤い色が特徴です。 那覇市",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-666cb0f7070de9be.mp3",
+   "text": "博物館や動物園がある大きな公園で、桜の名所です。 台東区",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-668562e047e546b7.mp3",
+   "text": "原爆の犠牲者をおぼえ、平和を祈る公園です。 広島市の中心",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-6697e7c6e3b83ee4.mp3",
+   "text": "たくさんのシカが自由に歩く広い公園です。 奈良市の中心",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-71031a6c41e403d8.mp3",
+   "text": "原爆で残った建物で、平和の大切さを伝えています。 広島市の中心",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-742e65e707395e69.mp3",
+   "text": "徳川将軍が使った城で、「鳴く床」が有名です。 京都市中京区",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-746f79175c5cd0bb.mp3",
+   "text": "青い海と白い砂浜が美しい南の島です。 沖縄県の八重山諸島",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-7c1255945d7bc937.mp3",
+   "text": "高い竹が続く、静かで美しい道です。 京都市西部の嵐山",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-7c3ed29e8fa1fca5.mp3",
+   "text": "ゾウの鼻の形をした岩がある海ぞいの名所です。 恩納村",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-7ef900463639d526.mp3",
+   "text": "「京都の台所」と呼ばれる細長い市場です。 京都市中京区",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-80567fc6fd32621e.mp3",
+   "text": "小さな山や池を集めて作った美しい日本庭園です。 広島市の中心",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-8307a2cdee5ec70e.mp3",
+   "text": "山から見る夜景と朝市で有名な港町です。 北海道の南のはし",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-84e13a757f356b76.mp3",
+   "text": "宮島にある山で、上からせとうちの海が見えます。 宮島",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-854cf97421ebaa82.mp3",
+   "text": "原爆の被害や歴史を学べる博物館です。 平和記念公園の中",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-87174a1475796f14.mp3",
+   "text": "新鮮な魚やカニが買える、にぎやかな市場です。 金沢市の中心",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-88841d7f88229425.mp3",
+   "text": "札幌の中心にある細長い公園で、雪まつりの会場です。 札幌市の中心",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-89f79b3df0fd800c.mp3",
+   "text": "草におおわれた低い山で、上から奈良の町が見えます。 奈良市の奈良公園の東",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-8daac186c88ed127.mp3",
+   "text": "大きな大仏があるお寺で、木の建物としてとても大きいです。 奈良市の奈良公園の中",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-93564e3f4e1a9e47.mp3",
+   "text": "たくさんの石や銅のとうろうが並ぶ有名な神社です。 奈良市の奈良公園の東",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-9a1f82c7a07958b7.mp3",
+   "text": "世界でも大きな水族館で、ジンベエザメが見られます。 大阪市港区",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-9be1678cf3a96403.mp3",
+   "text": "聖徳太子が建てた、日本でも古いお寺です。 大阪市天王寺区",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-9fddebe6009f9c0a.mp3",
+   "text": "明治天皇をまつる神社で、大きな森の中にあります。 渋谷区の原宿の近く",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-a59113ef38f4b3ab.mp3",
+   "text": "かくし部屋や仕掛けが多く、「忍者寺」と呼ばれています。 金沢市南部",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-af1aec7fc585814e.mp3",
+   "text": "古い木の茶屋が並ぶ、風情のある町です。 金沢市東部",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-ba3cdce5de140d5a.mp3",
+   "text": "丸い形の現代アートの美術館で、プールの作品が人気です。 金沢市の中心",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frpl-bbf9c6df67442f19.mp3",
+   "text": "五重塔と桜と富士山が一緒に見える有名な場所です。 山梨県富士吉田市",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-c455aae30b085c19.mp3",
+   "text": "映画をテーマにした大きな遊園地です。 大阪市此花区",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-c51400453c9f44ce.mp3",
+   "text": "北海道の中心の都市で、時計台やビール工場が有名です。 北海道の西部",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-c563e391cc2438cb.mp3",
+   "text": "琉球で最も大切にされてきた祈りの聖地です。 南城市",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-c683892d58e9d10b.mp3",
+   "text": "新鮮な魚や果物が並ぶ人気の市場です。 大阪市中央区",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-c83fb85452c00d01.mp3",
+   "text": "川ぞいの繁華街で、ネオンの看板や屋台がにぎやかです。 大阪市中央区",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:osaka:place"
+  },
+  {
+   "file": "frpl-cf70ca97694724f0.mp3",
+   "text": "たくさんの人が一度に渡る、とても有名な交差点です。 渋谷区",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-d7a166e87b4e8565.mp3",
+   "text": "那覇の中心にある、お店が並ぶにぎやかな通りです。 那覇市",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-d865097b11ab155d.mp3",
+   "text": "夏にむらさきのラベンダー畑が広がる町です。 北海道の中央",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-d9a41081f15d131d.mp3",
+   "text": "電気製品やアニメの店がたくさんある町です。 千代田区",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-da0610575374bf08.mp3",
+   "text": "長い橋でつながった、海がとても青い小さな島です。 今帰仁村",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:okinawa:place"
+  },
+  {
+   "file": "frpl-da9a611444f86173.mp3",
+   "text": "「鯉城」とも呼ばれる城で、戦後に建て直されました。 広島市の中心",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hiroshima:place"
+  },
+  {
+   "file": "frpl-dc08ffc54ca894dd.mp3",
+   "text": "木でできた大きな舞台から町が見えるお寺です。 京都市東山区",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-e1840fadd03700b1.mp3",
+   "text": "箱根にある湖で、船に乗って富士山を見られます。 神奈川県箱根町",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-e24655c1c40443b5.mp3",
+   "text": "聖徳太子が建てた、世界で最も古い木のお寺です。 奈良県斑鳩町",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:nara:place"
+  },
+  {
+   "file": "frpl-e40112fbd64d4dc8.mp3",
+   "text": "古い木の家が並び、芸者に会えることもある町です。 京都市東山区",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:kyoto:place"
+  },
+  {
+   "file": "frpl-f0e0eb0d85a93a4c.mp3",
+   "text": "高さ634メートルの電波塔で、展望台から街が見えます。 墨田区",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:tokyo:place"
+  },
+  {
+   "file": "frpl-f1412f616c3e0211.mp3",
+   "text": "ペンギンやシロクマの見せ方で人気の動物園です。 旭川市",
+   "rate": "-4%",
+   "role": "f1",
+   "source": "japan:hokkaido:place"
+  },
+  {
+   "file": "frpl-f59531bec4f8a194.mp3",
+   "text": "3776メートルの頂上で、夏にご来光を見る人が多いです。 富士山の一番上",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:fuji-hakone:place"
+  },
+  {
+   "file": "frpl-f70b7cdfed3a299a.mp3",
+   "text": "日本でも有名な庭園で、池や木が季節ごとに美しいです。 金沢市の中心",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:kanazawa:place"
+  },
+  {
+   "file": "frrd-0930031452f27bbb.mp3",
+   "text": "2月、私は札幌の雪まつりへ行きました。大通公園には大きな雪の像がたくさんありました。\n\nお城やアニメのキャラクターの像もあって、びっくりしました。夜はライトアップされて、もっときれいでした。\n\n寒かったので、あたたかいラーメンを食べました。みそラーメンは北海道の名物です。",
+   "rate": "-4%",
+   "role": "f2",
+   "source": "japan:hokkaido:reading"
+  },
+  {
+   "file": "frrd-0ed3c73acf9dc8a0.mp3",
+   "text": "沖縄に着くと、空気があたたかかったです。海はとても青くて、びっくりしました。\n\n私は石垣島でシュノーケリングをしました。海の中にはカラフルな魚やサンゴがたくさんいました。\n\n夜は三線の音楽を聞きながら、ゴーヤーチャンプルーを食べました。少しにがかったですが、おいしかったです。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:okinawa:reading"
+  },
+  {
+   "file": "frrd-2d89293ada82c29a.mp3",
+   "text": "朝、私は電車に乗って浅草へ行きました。浅草寺でお参りをして、お土産を買いました。\n\n昼は渋谷でラーメンを食べました。交差点はとても人が多かったです。\n\n夜はスカイツリーに登りました。上から見る東京の夜景はとてもきれいでした。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:tokyo:reading"
+  },
+  {
+   "file": "frrd-77e6ec91a9f56808.mp3",
+   "text": "私はフェリーに乗って宮島へ行きました。海の上に赤い鳥居が見えました。\n\n満潮だったので、鳥居が海にうかんでいるように見えました。とても美しかったです。\n\n島ではシカが歩いていました。それから、名物のもみじまんじゅうを買って食べました。あまくておいしかったです。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:hiroshima:reading"
+  },
+  {
+   "file": "frrd-9e1749db21a958f2.mp3",
+   "text": "私は箱根へ旅行に行きました。まず温泉に入って、体を休めました。\n\n次の日、芦ノ湖で船に乗りました。空がはれていて、富士山がとてもよく見えました。\n\n頂上には雪がありました。写真をたくさんとりました。日本で一番高い山を見られて、うれしかったです。",
+   "rate": "-4%",
+   "role": "f3",
+   "source": "japan:fuji-hakone:reading"
+  },
+  {
+   "file": "frrd-a6797c48366a3887.mp3",
+   "text": "秋になると、京都の山が赤や黄色になります。私は友だちと清水寺へ行きました。\n\n舞台から見る紅葉はとてもきれいでした。近くのお店で抹茶のアイスを食べました。\n\n帰りに祇園を歩きました。着物を着た人がたくさんいて、昔の京都を感じました。",
+   "rate": "-4%",
+   "role": "m1",
+   "source": "japan:kyoto:reading"
+  },
+  {
+   "file": "frrd-ad8589ba5c389642.mp3",
+   "text": "冬の金沢は雪が多いです。私は兼六園へ行きました。\n\n木にはなわがかけてあって、雪の重さから守っていました。これを「雪吊り」と言います。とても美しかったです。\n\nそのあと、近江町市場で新鮮なカニを食べました。体が温かくなりました。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:kanazawa:reading"
+  },
+  {
+   "file": "frrd-bc9623a4547c4010.mp3",
+   "text": "大阪に着いて、まず道頓堀へ行きました。川の近くにはたくさんのお店がありました。\n\n屋台でたこ焼きを買いました。あつくて、とてもおいしかったです。それからお好み焼きも食べました。\n\n店の人は大阪弁で「おおきに」と言いました。「ありがとう」という意味です。町の人はみんな明るかったです。",
+   "rate": "-4%",
+   "role": "m3",
+   "source": "japan:osaka:reading"
+  },
+  {
+   "file": "frrd-bcdd3215d994d709.mp3",
+   "text": "奈良公園に行くと、すぐにシカに会いました。シカは人をこわがりません。\n\n私はお店でシカせんべいを買いました。せんべいを見せると、シカが近くに来ました。中には、おじぎをするシカもいました。\n\nそれから東大寺へ行って、大きな大仏を見ました。とても大きくて、びっくりしました。",
+   "rate": "-4%",
+   "role": "m2",
+   "source": "japan:nara:reading"
+  },
+  {
+   "file": "frvc-007ef2817354be28.mp3",
+   "text": "便利",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-0579971e0d2b36aa.mp3",
+   "text": "城",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-068e9f3054e98aa5.mp3",
+   "text": "島々",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-06cd7186b9224663.mp3",
+   "text": "有名",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-073d8528405ef631.mp3",
+   "text": "前",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-0e248e5603d3e908.mp3",
+   "text": "山",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-0fa963cec6165457.mp3",
+   "text": "都市",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-16d2096988e82e67.mp3",
+   "text": "着物",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-1b705b89eedff6e8.mp3",
+   "text": "笑う",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-1c7fff2e2e56d1ab.mp3",
+   "text": "公園",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-233a7792b2f671a0.mp3",
+   "text": "産地",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-258f526ba9abfce9.mp3",
+   "text": "人口",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-27e6851a48c0bcc0.mp3",
+   "text": "金箔",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-29c21441e8fc1b74.mp3",
+   "text": "使い",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-29d421ddc5a9ac88.mp3",
+   "text": "抹茶",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-2c20aade2d855b47.mp3",
+   "text": "言葉",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-35ba6d1bd9e1b878.mp3",
+   "text": "紅葉",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-3827cedf06968597.mp3",
+   "text": "鳥居",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-38a48d36d9d77d47.mp3",
+   "text": "うかぶ",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-39268871fe04ef46.mp3",
+   "text": "沢",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-4282345f2ab1b99c.mp3",
+   "text": "原爆",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-48c14622317306d2.mp3",
+   "text": "北",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-4b89fc279601300f.mp3",
+   "text": "名物",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-4c974ea89d439aaf.mp3",
+   "text": "自由",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-4ca073ac1d468fb9.mp3",
+   "text": "お寺",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-4ea3086794c2b7c4.mp3",
+   "text": "神社",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-5296fc1a4af1b04a.mp3",
+   "text": "守り神",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-52a39b791a811cfd.mp3",
+   "text": "祈る",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-5540353d688f6c59.mp3",
+   "text": "茶屋",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-58c2d9447ca6079c.mp3",
+   "text": "湖",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-58e4856554d00372.mp3",
+   "text": "祭り",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-5abfcbebeed7e1b7.mp3",
+   "text": "降る",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-5b075b86f466d6a2.mp3",
+   "text": "畑",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-5be98c7cbd33dbdd.mp3",
+   "text": "王国",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-5c334491092c2c45.mp3",
+   "text": "美術館",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-5ca2bd4e86670715.mp3",
+   "text": "楽器",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-6403ee2beb55189f.mp3",
+   "text": "えがく",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-661cf28cf5e96dd7.mp3",
+   "text": "歩く",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-685779bb2275eeed.mp3",
+   "text": "世界遺産",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-687ade63039b1a31.mp3",
+   "text": "平和",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-6e82f8a42083399f.mp3",
+   "text": "文化",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-725aed43386d8175.mp3",
+   "text": "噴火",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-787e70b0e18e037f.mp3",
+   "text": "新鮮",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-7d742a7f9f360004.mp3",
+   "text": "雪",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-7f1a22641bb170b8.mp3",
+   "text": "鹿",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-87a94db45b3bd23d.mp3",
+   "text": "神",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-8bf6f6170595478e.mp3",
+   "text": "大切",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-9098069016c7c329.mp3",
+   "text": "海の幸",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-9dc1a19f2c82a4eb.mp3",
+   "text": "看板",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-a1cf6e6d5a0aae05.mp3",
+   "text": "芸者",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-a3a61975e11c040a.mp3",
+   "text": "時代",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-a76072644bf63a63.mp3",
+   "text": "返す",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-a9e48e45f1ba35a5.mp3",
+   "text": "大仏",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-abd6c20cc9158536.mp3",
+   "text": "首都",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-ae8f14fe0b81a31b.mp3",
+   "text": "古い",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-b188c5e30da54825.mp3",
+   "text": "海",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-b26ab813edcac682.mp3",
+   "text": "市場",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-bb8db80d02c58590.mp3",
+   "text": "満潮",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-bbf72a1513bec248.mp3",
+   "text": "温泉",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-bc0d3ddc48ececb9.mp3",
+   "text": "寒い",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-bcbb5cf07fb940d6.mp3",
+   "text": "電車",
+   "rate": "-6%",
+   "role": "f3",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-bd120dc6d3d324ad.mp3",
+   "text": "庭園",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-bd22a1fa97ded150.mp3",
+   "text": "豊か",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-bed802225f1aab43.mp3",
+   "text": "落とす",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:hiroshima:vocab"
+  },
+  {
+   "file": "frvc-c18a3754bb5fb384.mp3",
+   "text": "火山",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-c6ae5797b9b33899.mp3",
+   "text": "青い",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-caf1f189d7064f89.mp3",
+   "text": "食べ物",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-cd18d7dd34832728.mp3",
+   "text": "建物",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:nara:vocab"
+  },
+  {
+   "file": "frvc-cd9d7ebfe32579b5.mp3",
+   "text": "頂上",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:fuji-hakone:vocab"
+  },
+  {
+   "file": "frvc-ce72cd6b4eb0f9cb.mp3",
+   "text": "牛乳",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-d51dd8d130ce462e.mp3",
+   "text": "都",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-d63f619942b9e0d8.mp3",
+   "text": "自然",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-d99b1bfeda62e23d.mp3",
+   "text": "交差点",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-df28029e30f5f306.mp3",
+   "text": "商人",
+   "rate": "-6%",
+   "role": "m3",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-e6ac67fb746abeb4.mp3",
+   "text": "南",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-e9d57f21b0073da7.mp3",
+   "text": "高い",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:tokyo:vocab"
+  },
+  {
+   "file": "frvc-eb27f636d2c3d4ad.mp3",
+   "text": "作る",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-ef09be27993f959f.mp3",
+   "text": "残る",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:kyoto:vocab"
+  },
+  {
+   "file": "frvc-f3947588a79a7902.mp3",
+   "text": "長生き",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:okinawa:vocab"
+  },
+  {
+   "file": "frvc-f3b21c53a7c688b8.mp3",
+   "text": "城下町",
+   "rate": "-6%",
+   "role": "m1",
+   "source": "japan:kanazawa:vocab"
+  },
+  {
+   "file": "frvc-fcbb1f211c114eac.mp3",
+   "text": "明るい",
+   "rate": "-6%",
+   "role": "f1",
+   "source": "japan:osaka:vocab"
+  },
+  {
+   "file": "frvc-fd989055061149f3.mp3",
+   "text": "島",
+   "rate": "-6%",
+   "role": "m2",
+   "source": "japan:hokkaido:vocab"
+  },
+  {
+   "file": "frvc-ff61e718aab27523.mp3",
+   "text": "登山",
+   "rate": "-6%",
+   "role": "f2",
+   "source": "japan:fuji-hakone:vocab"
+  }
+ ]
+}
