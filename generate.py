@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# TTS generation harness. Reads a manifest of French clips and writes one audio
+# TTS generation harness. Reads a manifest of Japanese clips and writes one audio
 # file per clip. The ONLY thing you must wire up is `synth()` — the actual call
 # to the Qwen TTS that is installed on THIS machine. Everything else (looping,
 # naming, skipping already-done clips, output folder) is handled for you.
@@ -19,12 +19,19 @@ os.makedirs(OUT_DIR, exist_ok=True)
 # Qwen TTS install. Use 3 distinct female + 3 distinct male voices if you have them
 # (the test only uses f1/m1/f2/m2). Fill these in after you check what's available.
 ROLE_TO_VOICE = {
-    "f1": "FILL_ME_jp_female_1",
-    "m1": "FILL_ME_jp_male_1",
-    "f2": "FILL_ME_jp_female_2",
-    "m2": "FILL_ME_jp_male_2",
-    "f3": "FILL_ME_jp_female_3",
-    "m3": "FILL_ME_jp_male_3",
+    # Only "Ono_Anna" (playful Japanese female) is a native-Japanese voice in this
+    # 9-voice CustomVoice-0.6B set — the model card's own "best results" table lists
+    # every other voice as Chinese/English/Korean native. Same tradeoff as the French
+    # job (which used Chinese/English voices for French): the model is multilingual at
+    # the language level (confirmed "japanese" in get_supported_languages()), so cross-
+    # language voices still work, just not voice-native. Lead with Ono_Anna, fill the
+    # rest with the same set used for French for consistency/variety.
+    "f1": "ono_anna",
+    "m1": "aiden",
+    "f2": "vivian",
+    "m2": "dylan",
+    "f3": "serena",
+    "m3": "eric",
 }
 
 # Local Qwen3-TTS server set up on this box (see ~/qwen_tts_server.py /
@@ -49,7 +56,7 @@ SAMPLING = {
 }
 # Goal: NEUTRAL, even, un-exaggerated delivery (Azure-like), NOT expressive/warm.
 # If the server honors an OpenAI-style `instructions` field, this pushes it calmer;
-# harmless if ignored. Keep it in French.
+# harmless if ignored. Keep it in Japanese.
 STYLE_INSTRUCTIONS = "自然で落ち着いた中立的な声で、標準的な東京アクセントで、はっきりと読んでください。"
 
 import subprocess, tempfile, urllib.request
@@ -58,13 +65,22 @@ FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()  # static binary; no system ffmpeg/sudo
 
 
 def synth(text: str, voice: str, rate_pct: str, out_path: str) -> None:
-    """Synthesize `text` (French, fr-FR) with the local Qwen3-TTS server; write an mp3 to out_path."""
+    """Synthesize `text` (Japanese, ja-JP) with the local Qwen3-TTS server; write an mp3 to out_path."""
     payload = {
         "model": "qwen3-tts-customvoice",
         "input": text,
         "voice": voice,
         "language": "japanese",
         "instructions": STYLE_INSTRUCTIONS,   # ignored by servers that don't support it
+        # ROOT-CAUSE FIX from the French job: the library's default max_new_tokens=2048
+        # vastly over-provisions the KV cache for nearly every clip (the codec runs at
+        # 12Hz regardless of language) and was directly implicated in a mass-failure
+        # cascade on this box's razor-thin GPU headroom. Scale to text length instead.
+        # Japanese characters carry more information per character than French's Latin
+        # alphabet (kanji especially), so this uses a larger per-character multiplier
+        # than the French job's formula to stay safely generous (manifest max is 141
+        # chars -> ~1610 tokens here, still well under the 2048 cap).
+        "max_new_tokens": min(2048, max(150, len(text) * 10 + 200)),
     }
     payload.update(SAMPLING)                   # temperature/top_p for natural prosody
     # BUG FIX (found during the calmness sweep): temperature=0.0 with sampling still
@@ -127,7 +143,7 @@ def main():
         print("Failed ids/files:", failed)
     print(f"Output in: {OUT_DIR}")
     print("Send that folder back. On the Mac it goes into "
-          "source-materials/french/tts-test/qwen-out/ for A/B listening.")
+          "source-materials/japanese/audio/ for the CDN publish.")
 
 
 if __name__ == "__main__":
